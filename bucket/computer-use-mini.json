@@ -1,0 +1,24 @@
+{
+    "version": "0.10.27",
+    "description": "Single-binary safe Rust remote Computer-Use and Signed-In Chrome MCP server (1-URL zero-step connect)",
+    "homepage": "https://github.com/joenayer/computer-use-mini",
+    "license": "MIT|Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/joenayer/computer-use-mini/releases/download/v0.10.27/computer-use-mini-windows-x86_64.zip",
+            "hash": "e09c88dc69d87709e776b4c03dbba67c60c77173952d86a2c38ac82e6ce3af9d"
+        }
+    },
+    "bin": "mini-mcpd.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/joenayer/computer-use-mini/releases/download/v$version/computer-use-mini-windows-x86_64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
